@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>HP67 Business App</title>
+  <meta name="description" content="HooDPlaka67 Business App fuer Auftraege, Buchhaltung, Stickerpreise und Produktverwaltung.">
+  <meta name="theme-color" content="#101116">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="HP67">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">HP</div>
+        <div>
+          <p>HooDPlaka67</p>
+          <h1>Business App</h1>
+        </div>
+      </div>
+      <nav class="module-nav" id="moduleNav" aria-label="Module"></nav>
+    </header>
+
+    <main>
+      <section class="view active" id="dashboardView"></section>
+      <section class="view" id="ordersView"></section>
+      <section class="view" id="accountingView"></section>
+      <section class="view" id="calculatorView"></section>
+      <section class="view" id="productsView"></section>
+      <section class="view" id="dataView"></section>
+    </main>
+  </div>
+
+  <dialog id="editorDialog">
+    <form method="dialog" class="dialog-card" id="editorForm">
+      <div class="dialog-head">
+        <strong id="editorTitle">Bearbeiten</strong>
+        <button class="icon-button" value="cancel" type="submit" aria-label="Schliessen">×</button>
+      </div>
+      <div class="dialog-body" id="editorBody"></div>
+      <div class="dialog-foot">
+        <button class="button ghost" value="cancel" type="submit">Abbrechen</button>
+        <button class="button primary" id="editorSave" value="default" type="submit">Speichern</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
